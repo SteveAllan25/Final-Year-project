@@ -1,0 +1,14 @@
+# Virtual environments
+env/
+venv/
+disaster_response_system/env/
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Environment variables
+.env
